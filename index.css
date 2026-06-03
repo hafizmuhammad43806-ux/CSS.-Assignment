@@ -1,0 +1,9 @@
+.box img{
+background-color: aqua;
+padding: 3px;
+float: left;
+width: 250px;
+height: 400px;
+border-radius: 12px;
+margin: 1px;
+}
